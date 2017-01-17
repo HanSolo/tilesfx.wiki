@@ -9,7 +9,7 @@ You could find the binaries either on Maven Central or on [bintray](https://bint
 You simply can take a look at the demo by calling 'gradle Demo' on the command line
 
 ## Youtube videos
-TilesFX Demo (older version) ![youtube](https://youtu.be/ciLgilAAF0s)
+TilesFX Demo (older version) [youtube](https://youtu.be/ciLgilAAF0s)
 
 TilesFX in combination with Medusa [youtube] (https://youtu.be/cOiDLPESS_A)
 
