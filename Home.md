@@ -20,4 +20,4 @@ On the following image you can see the elements that are available on most of th
 The dashed line visualizes the area that is available for custom controls when using the
 CustomTileSkin in combination with setGraphic(YOUR CUSTOM CONTROL).
 
-[!General Elements](https://dl.dropboxusercontent.com/u/84552/TilesFX_General.png)
+![General Elements](https://dl.dropboxusercontent.com/u/84552/TilesFX_General.png)
