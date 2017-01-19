@@ -15,6 +15,9 @@ TilesFX in combination with Medusa [youtube] (https://youtu.be/cOiDLPESS_A)
 
 TilesFx in combination with Medusa with 10ms updates [youtube] (https://youtu.be/ybDlnt7lxnw)
 
+## Demo
+A demo of TilesFX in combination with Medusa, Regulators and Ikonli can be found [here] (https://github.com/HanSolo/tilesfxdemo)
+
 ## General Elements
 On the following image you can see the elements that are available on most of the tiles.
 The dashed line visualizes the area that is available for custom controls when using the
