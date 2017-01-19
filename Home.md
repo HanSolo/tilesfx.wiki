@@ -7,6 +7,7 @@ You could find the binaries either on Maven Central or on [bintray](https://bint
 
 ## Demo
 You simply can take a look at the demo by calling 'gradle Demo' on the command line
+Another demo of TilesFX in combination with Medusa, Regulators and Ikonli can be found [here] (https://github.com/HanSolo/tilesfxdemo)
 
 ## Youtube videos
 TilesFX Demo (older version) [youtube](https://youtu.be/ciLgilAAF0s)
@@ -14,9 +15,6 @@ TilesFX Demo (older version) [youtube](https://youtu.be/ciLgilAAF0s)
 TilesFX in combination with Medusa [youtube] (https://youtu.be/cOiDLPESS_A)
 
 TilesFx in combination with Medusa with 10ms updates [youtube] (https://youtu.be/ybDlnt7lxnw)
-
-## Demo
-A demo of TilesFX in combination with Medusa, Regulators and Ikonli can be found [here] (https://github.com/HanSolo/tilesfxdemo)
 
 ## General Elements
 On the following image you can see the elements that are available on most of the tiles.
