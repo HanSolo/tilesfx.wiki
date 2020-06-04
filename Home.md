@@ -2,8 +2,11 @@
 
 Welcome to TilesFX, a JavaFX library containing Tiles for Dashboards.
 
+At the moment (Version 11.38) the library contains 50 predefined skins but it's easy to create your own skins. In the TilesFX demo mentioned below you will find an example on how to create a custom skin.
+If you would like to find out how to use the different skins please take a look at the Demo.class in the tilesfx repository.
+
 ## Binaries
-You could find the binaries either on Maven Central or on [bintray](https://bintray.com/hansolo/tilesfx)
+You could find the binaries either on [Maven Central](https://search.maven.org/search?q=tilesfx) or on [bintray](https://bintray.com/hansolo/tilesfx)
 
 ## Demo
 You simply can take a look at the demo by calling 'gradle Demo' on the command line
