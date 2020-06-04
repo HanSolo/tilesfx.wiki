@@ -8,6 +8,8 @@ You could find the binaries either on Maven Central or on [bintray](https://bint
 ## Demo
 You simply can take a look at the demo by calling 'gradle Demo' on the command line
 Another demo of TilesFX in combination with Medusa, Regulators and Ikonli can be found [here] (https://github.com/HanSolo/tilesfxdemo)
+Please be aware that this demo is running on JDK 8 but the library was ported to JDK 11 in the meantime!!!
+Nevertheless all things in the TileFX demo are still valid, meaning to say you can still take a look at the demo and see how things are done.
 
 ## Youtube videos
 TilesFX Demo (older version) [youtube](https://youtu.be/ciLgilAAF0s)
@@ -20,5 +22,3 @@ TilesFx in combination with Medusa with 10ms updates [youtube] (https://youtu.be
 On the following image you can see the elements that are available on most of the tiles.
 The dashed line visualizes the area that is available for custom controls when using the
 CustomTileSkin in combination with setGraphic(YOUR CUSTOM CONTROL).
-
-![General Elements](https://dl.dropboxusercontent.com/u/84552/TilesFX_General.png)
